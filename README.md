@@ -43,31 +43,24 @@ machine learning models to predict the number of units sold based on product fea
 
 ## 📂 Project Structure
 
-project/
-│── data/
-│ └── ecommerce_furniture_dataset_2024.csv
-│── notebook/
-│ └── ecommerce_furniture_analysis.ipynb
-│── docs/
-│ └── Project_Documentation.pdf
-│── slides/
-│ └── Project_Presentation.pptx
-│── .gitignore
-│── requirements.txt
-│── README.md
 
 
 project/
+
 │── data/
+
 │ └── ecommerce_furniture_dataset_2024.csv
-│── notebook/
-│ └── ecommerce_furniture_analysis.ipynb
-│── docs/
-│ └── Project_Documentation.pdf
-│── slides/
-│ └── Project_Presentation.pptx
+
+
+│──  ecommerce_furniture_analysis.ipynb
+
+
+│ Project_Presentation.pptx
+
 │── .gitignore
+
 │── requirements.txt
+
 │── README.md
 
 ```
